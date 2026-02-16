@@ -51,22 +51,6 @@ Este projeto tem como objetivo demonstrar conceitos fundamentais do desenvolvime
 
 ---
 
-🔮 Melhorias Futuras
-
-Sistema de recorde (High Score)
-
-Animações do personagem
-
-Sons e música de fundo
-
-Menu inicial
-
-Sistema de dificuldade progressiva
-
-Versão para dispositivos móveis
-
----
-
 👤 Autor
 
 Gabriel
